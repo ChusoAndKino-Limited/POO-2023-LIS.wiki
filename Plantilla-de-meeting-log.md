@@ -1,3 +1,4 @@
+```markdown
 <!--Título de la reunión, 
 puede ser el número de la reunión-->
 # Meeting title 
@@ -14,3 +15,4 @@ En esta parte se detalla cada tema que se trató, en que consiste, cómo se llev
 ## Conslusion
 
 Se redacta lo que se logró (pueden ser tareas concretadas), los acuerdos o las tareas nuevas o pendientes (quienes fueron asignados o si quedó pendiente)
+```
