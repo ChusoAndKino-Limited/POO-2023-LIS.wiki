@@ -1,5 +1,4 @@
 **La nomenclatura de las bitácoras es la siguiente:** 
-
 `meeting-log-01_09.18.2023.md`
 
 ```markdown
