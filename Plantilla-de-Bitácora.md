@@ -1,3 +1,6 @@
+## La nomenclatura de las bitácoras es la siguiente:
+`meeting-log-01_09.18.2023`
+
 ```markdown
 <!--Título de la reunión, 
 puede ser el número de la reunión-->
